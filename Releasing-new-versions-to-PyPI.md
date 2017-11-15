@@ -1,7 +1,7 @@
 1. Make sure you have the appropriate credentials in your ~/.pypirc.
 2. Update and tag release
 ```
-    git commit --allow-empty -m "Release v???"
+    git commit --allow-empty -m "Release v?.?.?"
     git tag ?.?.?
     git push --tags origin master
 ```
