@@ -6,7 +6,7 @@
     git push --tags origin master
 ```
 
-3. Double check that CircleCI build is happy
+3. Double check that [CircleCI](https://circleci.com/gh/spotify/spotify-tensorflow/tree/master) build is happy
 4. Release to PyPI
 ```
 python setup.py sdist upload -r pypi
